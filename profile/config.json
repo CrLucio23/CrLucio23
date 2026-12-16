@@ -1,0 +1,95 @@
+{
+  "username": "CrLucio23",
+  "name": "Lucio",
+  "role": "Full stack developer and student of computer science",
+  "location": "Sant'Egidio del Monte Albino, Italia",
+
+  "photo": {
+    "file": "avatar.jpg",
+    "crop": { "x": 0.163, "y": 0.098, "size": 0.674 },
+    "background": { "maxSaturation": 0.16, "minLuminance": 95 },
+    "alt": "Portrait of Lucio drawn as a grid of squares"
+  },
+
+  "about": [
+    {
+      "type": "feat",
+      "message": "building GommeTrack, a smart management platform for tire shops with customer tracking, maintenance reminders and WhatsApp automation.",
+      "date": "Dec 2026 · Today"
+    },
+    {
+      "type": "learn",
+      "message": "diving deeper into distributed systems, software architecture, machine learning and modern full-stack development.",
+      "date": "Dec 2026 · This week"
+    },
+    {
+      "type": "ship",
+      "message": "developed Sport & Natura, a full-stack airsoft booking platform featuring reservations, admin tools and a responsive interface.",
+      "date": "Nov 2026 · Last month"
+    },
+    {
+      "type": "init",
+      "message": "started my programming journey, turning curiosity into code and ideas into real-world applications.",
+      "date": "2022 · Initial commit"
+    }
+  ],
+
+  "stack": [
+    "Java", "JavaScript", "TypeScript", "React", "Spring Boot", "Thymeleaf", "Node.js", "Express.js",
+    "PostgreSQL", "Supabase", "Docker", "Git", "GitHub", "Apache Maven", "Vite", "Tailwind CSS"
+  ],
+
+  "projects": [
+    {
+      "repo": "Scheda-Allenamento",
+      "name": "Scheda Allenamento",
+      "description": "A fitness tracking application designed to manage workout routines, track training progress, and record exercises, weights, repetitions and gym machine settings through an intuitive interface.",
+      "language": "JavaScript",
+      "tags": ["Fitness", "Tracking", "Workout"]
+    },
+    {
+      "repo": "Sport-Natura",
+      "name": "Sport & Natura",
+      "description": "A full-stack airsoft field booking platform: reservations, guest requests and an admin area, built with React, Vite, Express and PostgreSQL.",
+      "language": "JavaScript",
+      "tags": ["React", "Express", "PostgreSQL"]
+    },
+    {
+      "repo": "PewPewMF",
+      "name": "PewPewMF",
+      "description": "An airsoft and outdoor platform with a tactical gear shop, rentals, game session booking, partner events and support tickets, built on Spring Boot.",
+      "language": "Java",
+      "tags": ["Spring Boot", "Thymeleaf", "E-commerce"]
+    },
+    {
+      "repo": "CrtlMoto",
+      "name": "CrtlMoto",
+      "description": "A motorcycle parts e-commerce with cart, orders, payments, discount codes and an admin area, built with Jakarta Servlets, Maven and Tomcat.",
+      "language": "Java",
+      "tags": ["Java", "Maven", "E-commerce"]
+    }
+  ],
+
+  "links": [
+    { "label": "Instagram", "icon": "instagram", "url": "https://www.instagram.com/lcretella23/" },
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/CrLucio23" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/luciano-cretella-aabb82310/" },
+    { "label": "Email", "icon": "email", "url": "mailto:lcretella23@gmail.com" }
+  ],
+
+  "languages": {
+    "max": 6,
+    "exclude": []
+  },
+
+  "colors": {
+    "light": {
+      "bg": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A",
+      "levels": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "bg": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B",
+      "levels": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}

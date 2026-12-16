@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "profile-preview", "runtimeExecutable": "node", "runtimeArgs": ["profile/preview.mjs"], "port": 4173 }
+  ]
+}
